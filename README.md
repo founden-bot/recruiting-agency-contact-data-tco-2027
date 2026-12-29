@@ -1,6 +1,6 @@
 # 2027 Recruiting & Executive-Search Agency Contact-Data TCO Benchmark
 
-Total Cost of Ownership (TCO) model for US and EU recruiting agencies and executive-search boutiques evaluating January 1 annual seat renewals on ZoomInfo, Apollo, Lusha, and RocketReach vs shared non-expiring prepaid credit packs.
+Total Cost of Ownership (TCO) model for US and EU recruiting agencies and executive-search boutiques evaluating January 1 annual seat renewals on ZoomInfo, Apollo, Lusha, and RocketReach vs shared prepaid credit packs that are valid for 12 months.
 
 ## Summary Table
 | Agency Tier | Verified Emails / Yr | ZoomInfo Est./Yr | Apollo Pro Est./Yr | PeopleSearch.im Prepaid/Yr | Savings vs Apollo |
